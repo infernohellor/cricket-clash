@@ -1,0 +1,16 @@
+# Only the current game and the online relay go into the repo.
+/*
+!/.gitignore
+!/README.md
+!/game-newui/
+!/relay/
+
+# Godot editor cache, test output
+game-newui/.godot/
+game-newui/test_out/
+*.tmp
+
+# relay: installed packages and local dev state
+relay/node_modules/
+relay/.wrangler/
+relay/.dev.vars
